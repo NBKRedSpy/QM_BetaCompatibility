@@ -1,4 +1,4 @@
-The compatibility of my mods with the specified beta.
+The compatibility of my mods with the specifed version
 
 |||
 |--|--|
