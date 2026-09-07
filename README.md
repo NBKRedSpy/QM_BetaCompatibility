@@ -24,60 +24,61 @@ The name of the mods in the list below may be different than the name of the mod
 |--|--|
 |❌|CommandAlly|
 |✅|AutoLoadGame|
+|✅|CameraToExits|
 |✅|CompareDelta|
 |✅|ContextMenuHotkeys|
 |✅|EnemyCountIndicator_Continued|
 |✅|ExitWithoutSaveCommand|
+|✅|ExternalLog|
+|✅|ExtraDeployChecks|
 |✅|GraphicsResolutionToTop|
 |✅|HighlightDamagingEffects|
+|✅|ImplantIndicator|
 |✅|ImprovedSort|
 |✅|LockItemTransfer|
 |✅|MapMarkers|more projectswe
+|✅|MissionExpirationHighlight|
 |✅|MoreCombatInfo|
+|✅|MoreProjects|
+|✅|PauseOnProduction|
+|✅|PityUnlock|
+|✅|ProduceAsReady|
+|✅|RaidShowAlly|
 |✅|RecycleHotKey|
 |✅|ShowHunger|
-|❔|CameraToExits|
-|❔|DecreaseWeaponsDegradation|
-|❔|DontShootBoxes|
-|❔|ExternalLog|
-|❔|ExtraDeployChecks|
-|❔|ImplantIndicator|
-|❔|InstantResearch|
+|✅|ShowTechLevel|
+|✅|ShowUpgradeResources|
+|✅|SilentFood|
+|✅|SimpleDataLoader|
+|✅|SkipDaysCommand|
+|✅|SortExcess|
+|✅|SpawnMonsterCommand|
+|✅|SpawnMultipleCommand|
+|✅|SpeedToggle|
+|✅|StopOnDetected|
+|✅|StorageSort|
+|✅|TabHotkeys|
+|✅|UpdateWorkshopByName|
+|✅|DontShootBoxes|
+|✅|InstantResearch|
+|✅|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
+|❔|128 DecreaseWeaponsDegradation|
 |❔|ItalianTranslation|
 |❔|MapMoveSpeed|
-|❔|MiniMapMoveCamera|more projects
-|❔|MissionExpirationHighlight|
-|❔|MoreProjects|
-|❔|PauseOnProduction|
-|❔|PityUnlock|
-|❔|ProduceAsReady|
-|❔|RaidShowAlly|
-|❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔|ShowTechLevel|
-|❔|ShowUpgradeResources|
-|❔|SilentFood|
-|❔|SimpleDataLoader|
-|❔|SkipDaysCommand|
-|❔|SortExcess|
-|❔|SpawnMonsterCommand|
-|❔|SpawnMultipleCommand|
-|❔|SpeedToggle|
-|❔|StopOnDetected|
-|❔|StorageSort|
-|❔|TabHotkeys|
+|❔|MiniMapMoveCamera|
 |❔|UnityExplorer|
-|❔|UpdateWorkshopByName|
 
 # Red's Optional Tweaks sub items.
 
 |Status|Mod|
 |--|--|
+|✅|AlwaysHighlight|
 |✅|HoldToReload|
+|✅|Mouse Quick Toss Rebind|
+|✅|QMeterVisual|
+|✅|RecycleHotkey|
+|✅|RepeatProductionOrder|
+|✅|ShipSpeedBoost|
+|✅|ShowExpMaxed|
 |✅|SplitStackHotkeys|
 |✅|StackTotalInventoryCount|
-|❔|Mouse Quick Toss Rebind|
-|❔|QMeterVisual|
-|❔|RecycleHotkey|
-|❔|ShipSpeedBoost|
-|❔|Show Station Info|
-|❔|ShowExpMaxed|
