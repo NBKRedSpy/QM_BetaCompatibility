@@ -27,6 +27,8 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|CameraToExits|
 |✅|CompareDelta|
 |✅|ContextMenuHotkeys|
+|✅|DecreaseWeaponsDegradation|
+|✅|DontShootBoxes|
 |✅|EnemyCountIndicator_Continued|
 |✅|ExitWithoutSaveCommand|
 |✅|ExternalLog|
@@ -35,6 +37,8 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|HighlightDamagingEffects|
 |✅|ImplantIndicator|
 |✅|ImprovedSort|
+|✅|InstantResearch|
+|✅|ItalianTranslation - new entries that are not translated|
 |✅|LockItemTransfer|
 |✅|MapMarkers|more projectswe
 |✅|MissionExpirationHighlight|
@@ -45,6 +49,7 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|ProduceAsReady|
 |✅|RaidShowAlly|
 |✅|RecycleHotKey|
+|✅|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
 |✅|ShowHunger|
 |✅|ShowTechLevel|
 |✅|ShowUpgradeResources|
@@ -58,15 +63,10 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|StopOnDetected|
 |✅|StorageSort|
 |✅|TabHotkeys|
+|✅|UnityExplorer|
 |✅|UpdateWorkshopByName|
-|✅|DontShootBoxes|
-|✅|InstantResearch|
-|✅|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|✅|DecreaseWeaponsDegradation|
-|✅|ItalianTranslation - new entries that are not translated|
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|
-|✅|UnityExplorer|
 
 # Red's Optional Tweaks sub items.
 
