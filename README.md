@@ -62,11 +62,11 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|DontShootBoxes|
 |✅|InstantResearch|
 |✅|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔|128 DecreaseWeaponsDegradation|
-|❔|ItalianTranslation|
+|✅|DecreaseWeaponsDegradation|
+|✅|ItalianTranslation - new entries that are not translated|
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|
-|❔|UnityExplorer|
+|✅|UnityExplorer|
 
 # Red's Optional Tweaks sub items.
 
