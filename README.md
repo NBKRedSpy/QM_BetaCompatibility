@@ -24,12 +24,12 @@ The name of the mods in the list below may be different than the name of the mod
 |--|--|
 |❔|SilentFood|
 |❔|StorageSort|
-|❔|AutoLoadGame|
+|✅|AutoLoadGame|
 |❔|CameraToExits|
 |❔|CommandAlly|
 |❔|CompareDelta|
 |❔|ContextMenuHotkeys|
-|❔|EnemyCountIndicator_Continued|
+|✅|EnemyCountIndicator_Continued|
 |❔|ExitWithoutSaveCommand|
 |❔|ExternalLog|
 |❔|ExtraDeployChecks|
