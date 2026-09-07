@@ -23,36 +23,36 @@ The name of the mods in the list below may be different than the name of the mod
 |Status|Mod|
 |--|--|
 |❌|CommandAlly|
-|❔|AutoLoadGame|
+|✅|AutoLoadGame|
 |❔|CameraToExits|
-|❔|CompareDelta|
-|❔|ContextMenuHotkeys|
+|✅|CompareDelta|
+|✅|ContextMenuHotkeys|
 |❔|DecreaseWeaponsDegradation|
 |❔|DontShootBoxes|
-|❔|EnemyCountIndicator_Continued|
-|❔|ExitWithoutSaveCommand|
+|✅|EnemyCountIndicator_Continued|
+|✅|ExitWithoutSaveCommand|
 |❔|ExternalLog|
 |❔|ExtraDeployChecks|
-|❔|GraphicsResolutionToTop|
-|❔|HighlightDamagingEffects|
+|✅|GraphicsResolutionToTop|
+|✅|HighlightDamagingEffects|
 |❔|ImplantIndicator|
-|❔|ImprovedSort|
+|✅|ImprovedSort|
 |❔|InstantResearch|
 |❔|ItalianTranslation|
-|❔|LockItemTransfer|
-|❔|MapMarkers|more projectswe
+|✅|LockItemTransfer|
+|✅|MapMarkers|more projectswe
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|more projects
 |❔|MissionExpirationHighlight|
-|❔|MoreCombatInfo|
+|✅|MoreCombatInfo|
 |❔|MoreProjects|
 |❔|PauseOnProduction|
 |❔|PityUnlock|
 |❔|ProduceAsReady|
 |❔|RaidShowAlly|
-|❔|RecycleHotKey|
+|✅|RecycleHotKey|
 |❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔|ShowHunger|
+|✅|ShowHunger|
 |❔|ShowTechLevel|
 |❔|ShowUpgradeResources|
 |❔|SilentFood|
@@ -72,12 +72,12 @@ The name of the mods in the list below may be different than the name of the mod
 
 |Status|Mod|
 |--|--|
-|❔|HoldToReload|
+|✅|HoldToReload|
 |❔|Mouse Quick Toss Rebind|
 |❔|QMeterVisual|
 |❔|RecycleHotkey|
 |❔|ShipSpeedBoost|
 |❔|Show Station Info|
 |❔|ShowExpMaxed|
-|❔|SplitStackHotkeys|
-|❔|StackTotalInventoryCount|
+|✅|SplitStackHotkeys|
+|✅|StackTotalInventoryCount|
