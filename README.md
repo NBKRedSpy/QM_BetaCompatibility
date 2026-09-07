@@ -14,42 +14,48 @@ The name of the mods in the list below may be different than the name of the mod
 |🌟|The game now has this functionality or very close to the full functionality.  Unsubcribe from this mod.|
 |❌|Broken - no user action required.  Mod has been disabled with an update.  When the mod is fixed, the mod will be updated again and load as usual.|
 |❓| Reported, but cannot reproduce the issue.  Need user feedback.
-|☑️|No Change required.  The current version is compatible.|
-|✅|Fixed.  Has been updated on the workshop.  If needed, resubscribe|
+|✅|No Change required.  The current version is compatible.|
+|☑️|Fixed.  Has been updated on the workshop.  If needed, resubscribe|
 |❔|Unknown|
 
 # Mods
 
 |Status|Mod|
 |--|--|
-|❔|SilentFood|
-|❔|StorageSort|
-|✅|AutoLoadGame|
+|❌|CommandAlly|
+|❔|AutoLoadGame|
 |❔|CameraToExits|
-|❔|CommandAlly|
 |❔|CompareDelta|
 |❔|ContextMenuHotkeys|
-|✅|EnemyCountIndicator_Continued|
+|❔|DecreaseWeaponsDegradation|
+|❔|DontShootBoxes|
+|❔|EnemyCountIndicator_Continued|
 |❔|ExitWithoutSaveCommand|
 |❔|ExternalLog|
 |❔|ExtraDeployChecks|
-|✅|GraphicsResolutionToTop|
+|❔|GraphicsResolutionToTop|
+|❔|HighlightDamagingEffects|
 |❔|ImplantIndicator|
 |❔|ImprovedSort|
+|❔|InstantResearch|
+|❔|ItalianTranslation|
 |❔|LockItemTransfer|
 |❔|MapMarkers|more projectswe
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|more projects
 |❔|MissionExpirationHighlight|
 |❔|MoreCombatInfo|
+|❔|MoreProjects|
 |❔|PauseOnProduction|
 |❔|PityUnlock|
 |❔|ProduceAsReady|
 |❔|RaidShowAlly|
 |❔|RecycleHotKey|
+|❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
 |❔|ShowHunger|
 |❔|ShowTechLevel|
 |❔|ShowUpgradeResources|
+|❔|SilentFood|
 |❔|SimpleDataLoader|
 |❔|SkipDaysCommand|
 |❔|SortExcess|
@@ -57,16 +63,10 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|SpawnMultipleCommand|
 |❔|SpeedToggle|
 |❔|StopOnDetected|
+|❔|StorageSort|
+|❔|TabHotkeys|
 |❔|UnityExplorer|
 |❔|UpdateWorkshopByName|
-|❔|MoreProjects|
-|❔|DecreaseWeaponsDegradation|
-|❔|DontShootBoxes|
-|❔|HighlightDamagingEffects|
-|❔|InstantResearch - enable|
-|❔|ItalianTranslation - verify localization changes. Two new keys:  story.hiv_2_telegraph.dlg.stage3_hive_ellie_fail_resurrect story.hiv_2_telegraph.dlg.stage3_jane_ellie_death|
-|❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔|TabHotkeys - Says this was added to the game.  Verify every area that was added.|
 
 # Red's Optional Tweaks sub items.
 
@@ -76,7 +76,7 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|Mouse Quick Toss Rebind|
 |❔|QMeterVisual|
 |❔|RecycleHotkey|
-|❔|ShipSpeedBoost 197|
+|❔|ShipSpeedBoost|
 |❔|Show Station Info|
 |❔|ShowExpMaxed|
 |❔|SplitStackHotkeys|
