@@ -12,7 +12,7 @@ The name of the mods in the list below may be different than the name of the mod
 |prefix|Description|
 |--|--|
 |🌟|The game now has this functionality or very close to the full functionality.  Unsubcribe from this mod.|
-|❌|Broken - no user action required.  Mod has been disabled with an update.  When the mod is fixed, the mod will be updated again and load as usual.|
+|❌|Broken|
 |❓| Reported, but cannot reproduce the issue.  Need user feedback.
 |✅|No Change required.  The current version is compatible.|
 |☑️|Fixed.  Has been updated on the workshop.  If needed, resubscribe|
@@ -30,10 +30,11 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|SpawnMonsterCommand|
 |✅|SpawnMultipleCommand|
 |✅|UpdateWorkshopByName|
+|❌|ContextMenuHotkeys|
+|❌|SimpleDataLoader|
 |❔|CameraToExits|
 |❔|CommandAlly|
 |❔|CompareDelta|
-|❔|ContextMenuHotkeys|
 |❔|DecreaseWeaponsDegradation|
 |❔|DontShootBoxes|
 |❔|EnemyCountIndicator_Continued|
@@ -60,7 +61,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|ShowTechLevel|
 |❔|ShowUpgradeResources|
 |❔|SilentFood|
-|❔|SimpleDataLoader|
 |❔|SortExcess|
 |❔|SpeedToggle|
 |❔|StopOnDetected|
