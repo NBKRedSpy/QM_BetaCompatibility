@@ -31,6 +31,7 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|SpawnMultipleCommand|
 |✅|UpdateWorkshopByName|
 |❌|ContextMenuHotkeys|
+|❌|LockItemTransfer|
 |❌|RecycleHotKey|
 |❌|SimpleDataLoader|
 |❌|StorageSort|
@@ -48,7 +49,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|ImprovedSort|
 |❔|InstantResearch|
 |❔|ItalianTranslation - new entries that are not translated|
-|❔|LockItemTransfer|
 |❔|MapMarkers|
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|
