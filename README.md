@@ -31,7 +31,9 @@ The name of the mods in the list below may be different than the name of the mod
 |✅|SpawnMultipleCommand|
 |✅|UpdateWorkshopByName|
 |❌|ContextMenuHotkeys|
+|❌|RecycleHotKey|
 |❌|SimpleDataLoader|
+|❌|StorageSort|
 |❔|CameraToExits|
 |❔|CommandAlly|
 |❔|CompareDelta|
@@ -55,7 +57,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|PityUnlock|
 |❔|ProduceAsReady|
 |❔|RaidShowAlly|
-|❔|RecycleHotKey|
 |❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
 |❔|ShowHunger|
 |❔|ShowTechLevel|
@@ -64,7 +65,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|SortExcess|
 |❔|SpeedToggle|
 |❔|StopOnDetected|
-|❔|StorageSort|
 |❔|TabHotkeys|
 |❔|UnityExplorer|
 
