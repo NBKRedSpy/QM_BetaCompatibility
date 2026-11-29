@@ -2,8 +2,8 @@ The compatibility of my mods with the specifed version
 
 |||
 |--|--|
-|Targeting version|1.0.4.581s.2952480|
-|Date Started| 9/7/2026|
+|Targeting version|1.1.606s.a2234fe|
+|Date Started| 11/28/2026|
 
 The name of the mods in the list below may be different than the name of the mods on the Workshop page. 
 
@@ -22,63 +22,67 @@ The name of the mods in the list below may be different than the name of the mod
 
 |Status|Mod|
 |--|--|
-|❌|CommandAlly|
-|✅|AutoLoadGame|
-|✅|CameraToExits|
-|✅|CompareDelta|
-|✅|ContextMenuHotkeys|
-|✅|DecreaseWeaponsDegradation|
-|✅|DontShootBoxes|
-|✅|EnemyCountIndicator_Continued|
-|✅|ExitWithoutSaveCommand|
-|✅|ExternalLog|
-|✅|ExtraDeployChecks|
-|✅|GraphicsResolutionToTop|
-|✅|HighlightDamagingEffects|
-|✅|ImplantIndicator|
-|✅|ImprovedSort|
-|✅|InstantResearch|
-|✅|ItalianTranslation - new entries that are not translated|
-|✅|LockItemTransfer|
-|✅|MapMarkers|more projectswe
-|✅|MissionExpirationHighlight|
-|✅|MoreCombatInfo|
-|✅|MoreProjects|
-|✅|PauseOnProduction|
-|✅|PityUnlock|
-|✅|ProduceAsReady|
-|✅|RaidShowAlly|
-|✅|RecycleHotKey|
-|✅|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|✅|ShowHunger|
-|✅|ShowTechLevel|
-|✅|ShowUpgradeResources|
-|✅|SilentFood|
-|✅|SimpleDataLoader|
-|✅|SkipDaysCommand|
-|✅|SortExcess|
-|✅|SpawnMonsterCommand|
-|✅|SpawnMultipleCommand|
-|✅|SpeedToggle|
-|✅|StopOnDetected|
-|✅|StorageSort|
-|✅|TabHotkeys|
-|✅|UnityExplorer|
-|✅|UpdateWorkshopByName|
+|❔|AutoLoadGame|
+|❔|CameraToExits|
+|❔|CommandAlly|
+|❔|CompareDelta|
+|❔|ContextMenuHotkeys|
+|❔|DecreaseWeaponsDegradation|
+|❔|DontShootBoxes|
+|❔|EnemyCountIndicator_Continued|
+|❔|ExitWithoutSaveCommand|
+|❔|ExternalLog|
+|❔|ExtraDeployChecks|
+|❔|GraphicsResolutionToTop|
+|❔|HighlightDamagingEffects|
+|❔|ImplantIndicator|
+|❔|ImprovedSort|
+|❔|InstantResearch|
+|❔|ItalianTranslation - new entries that are not translated|
+|❔|LockItemTransfer|
+|❔|MapMarkers|more projectswe
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|
+|❔|MissionExpirationHighlight|
+|❔|MoreCombatInfo|
+|❔|MoreProjects|
+|❔|PauseOnProduction|
+|❔|PityUnlock|
+|❔|ProduceAsReady|
+|❔|RaidShowAlly|
+|❔|RecycleHotKey|
+|❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
+|❔|ShowHunger|
+|❔|ShowTechLevel|
+|❔|ShowUpgradeResources|
+|❔|SilentFood|
+|❔|SimpleDataLoader|
+|❔|SkipDaysCommand|
+|❔|SortExcess|
+|❔|SpawnMonsterCommand|
+|❔|SpawnMultipleCommand|
+|❔|SpeedToggle|
+|❔|StopOnDetected|
+|❔|StorageSort|
+|❔|TabHotkeys|
+|❔|UnityExplorer|
+|❔|UpdateWorkshopByName|
 
 # Red's Optional Tweaks sub items.
 
 |Status|Mod|
 |--|--|
-|✅|AlwaysHighlight|
-|✅|HoldToReload|
-|✅|Mouse Quick Toss Rebind|
-|✅|QMeterVisual|
-|✅|RecycleHotkey|
-|✅|RepeatProductionOrder|
-|✅|ShipSpeedBoost|
-|✅|ShowExpMaxed|
-|✅|SplitStackHotkeys|
-|✅|StackTotalInventoryCount|
+|❔|AlwaysHighlight|
+|❔|DurabilityDelta|
+|❔|FasterElevator|
+|❔|HoldToReload|
+|❔|MercenaryClassOutOfDate|
+|❔|Mouse Quick Toss Rebind|
+|❔|QMeterVisual|
+|❔|RecycleAndFridgeHotkey|
+|❔|RepeatProductionOrder|
+|❔|ShipSpeedBoost|
+|❔|ShowCapsuleAmount|
+|❔|ShowExpMaxed|
+|❔|SplitStackHotkeys|
+|❔|StackTotalInventoryCount|
