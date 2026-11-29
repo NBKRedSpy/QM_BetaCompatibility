@@ -22,7 +22,14 @@ The name of the mods in the list below may be different than the name of the mod
 
 |Status|Mod|
 |--|--|
-|❔|AutoLoadGame|
+|✅|AutoLoadGame|
+|✅|ExitWithoutSaveCommand|
+|✅|ExternalLog|
+|✅|GraphicsResolutionToTop|
+|✅|SkipDaysCommand|
+|✅|SpawnMonsterCommand|
+|✅|SpawnMultipleCommand|
+|✅|UpdateWorkshopByName|
 |❔|CameraToExits|
 |❔|CommandAlly|
 |❔|CompareDelta|
@@ -30,10 +37,7 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|DecreaseWeaponsDegradation|
 |❔|DontShootBoxes|
 |❔|EnemyCountIndicator_Continued|
-|❔|ExitWithoutSaveCommand|
-|❔|ExternalLog|
 |❔|ExtraDeployChecks|
-|❔|GraphicsResolutionToTop|
 |❔|HighlightDamagingEffects|
 |❔|ImplantIndicator|
 |❔|ImprovedSort|
@@ -57,16 +61,12 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|ShowUpgradeResources|
 |❔|SilentFood|
 |❔|SimpleDataLoader|
-|❔|SkipDaysCommand|
 |❔|SortExcess|
-|❔|SpawnMonsterCommand|
-|❔|SpawnMultipleCommand|
 |❔|SpeedToggle|
 |❔|StopOnDetected|
 |❔|StorageSort|
 |❔|TabHotkeys|
 |❔|UnityExplorer|
-|❔|UpdateWorkshopByName|
 
 # Red's Optional Tweaks sub items.
 
