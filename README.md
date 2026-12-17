@@ -22,11 +22,11 @@ The name of the mods in the list below may be different than the name of the mod
 
 |Status|Mod|
 |--|--|
+|❌|CommandAlly|
+|❌|ContextMenuHotkeys|
 |❔|AutoLoadGame|
 |❔|CameraToExits|
-|❔|CommandAlly|
 |❔|CompareDelta|
-|❔|ContextMenuHotkeys|
 |❔|DecreaseWeaponsDegradation|
 |❔|DontShootBoxes|
 |❔|EnemyCountIndicator_Continued|
