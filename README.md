@@ -24,6 +24,8 @@ The name of the mods in the list below may be different than the name of the mod
 |--|--|
 |❌|CommandAlly|
 |❌|ContextMenuHotkeys|
+|❌|StorageSort|
+|❌|LockItemTransfer|
 |❔|AutoLoadGame|
 |❔|CameraToExits|
 |❔|CompareDelta|
@@ -41,7 +43,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|ImprovedSort|
 |❔|InstantResearch|
 |❔|ItalianTranslation - new entries that are not translated|
-|❔|LockItemTransfer|
 |❔|MapMarkers|
 |❔|MapMoveSpeed|
 |❔|MiniMapMoveCamera|
@@ -67,7 +68,6 @@ The name of the mods in the list below may be different than the name of the mod
 |❔|SpawnMultipleCommand|
 |❔|SpeedToggle|
 |❔|StopOnDetected|
-|❔|StorageSort|
 |❔|TabHotkeys|
 |❔|UnityExplorer|
 |❔|UpdateWorkshopByName|
