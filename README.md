@@ -24,57 +24,60 @@ Temp Disabled Note:
 This mod has been temporarily disabled and no user intervention is required.  There is no need to unsubscribe.  Once the mod is compatible with 1.1, it will be automatically enabled.
 
 Thank you for the reports and your patience.
-|Status|Mod|
-|--|--|
-|❌|CommandAlly - temp disabled|
-|❌|ContextMenuHotkeys - temp disabled|
-|❌|StorageSort - temp disabled|
-|❌|LockItemTransfer - temp disabled|
-|❌|RecycleHotKey - temp disabled|
-|❔|AutoLoadGame|
-|❔|CameraToExits|
-|❔|CompareDelta|
-|❔|DecreaseWeaponsDegradation|
-|❔|DontShootBoxes|
-|❔|EnemyCountIndicator_Continued|
-|❔|ExitWithoutSaveCommand|
-|❔|ExternalLog|
-|❔|ExtraDeployChecks|
-|❔|FilterLog|
-|❔|GraphicsResolutionToTop|
-|❔|HighlightDamagingEffects|
-|❔|HoldToSkipTurn|
-|❔|ImplantIndicator|
-|❔|ImprovedSort|
-|❔|InstantResearch|
-|❔|ItalianTranslation - new entries that are not translated|
-|❔|MapMarkers|
-|❔|MapMoveSpeed|
-|❔|MiniMapMoveCamera|
-|❔|MissionExpirationHighlight|
-|❔|MoreCombatInfo|
-|❔|MoreProjects|
-|❔|NerfFloorScanner|
-|❔|NoFriendlyFire|
-|❔|PauseOnProduction|
-|❔|PityUnlock|
-|❔|ProduceAsReady|
-|❔|RaidShowAlly|
-|❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔|ShowHunger|
-|❔|ShowTechLevel|
-|❔|ShowUpgradeResources|
-|❔|SilentFood|
-|❔|SimpleDataLoader|
-|❔|SkipDaysCommand|
-|❔|SortExcess|
-|❔|SpawnMonsterCommand|
-|❔|SpawnMultipleCommand|
-|❔|SpeedToggle|
-|❔|StopOnDetected|
-|❔|TabHotkeys|
-|❔|UnityExplorer|
-|❔|UpdateWorkshopByName|
+
+**Needs tag update Column**: Not important to the user.  Means the informational Steam version tag needs to be updated.
+
+|Needs tag update|Status|Mod|
+|--|--|--|
+|Y|✅|AutoLoadGame|
+|Y|✅|CompareDelta|
+|Y|✅|ExitWithoutSaveCommand|
+|Y|✅|ExtraDeployChecks|
+|Y|✅|GraphicsResolutionToTop|
+|Y|✅|HighlightDamagingEffects|
+|Y|✅|HoldToSkipTurn|
+|Y|✅|ImplantIndicator|
+|Y|✅|SpawnMonsterCommand|
+|Y|✅|SpawnMultipleCommand|
+|Y|✅|SpeedToggle|
+|Y|✅|StopOnDetected|
+||❌|CommandAlly - temp disabled|
+||❌|ContextMenuHotkeys - temp disabled|
+||❌|LockItemTransfer - temp disabled|
+||❌|RecycleHotKey - temp disabled|
+||❌|StorageSort - temp disabled|
+||❔|CameraToExits|
+||❔|DecreaseWeaponsDegradation|
+||❔|DontShootBoxes|
+||❔|EnemyCountIndicator_Continued|
+||❔|ExternalLog|
+||❔|FilterLog|
+||❔|ImprovedSort|
+||❔|InstantResearch|
+||❔|ItalianTranslation - new entries that are not translated|
+||❔|MapMarkers|
+||❔|MapMoveSpeed|
+||❔|MiniMapMoveCamera|
+||❔|MissionExpirationHighlight|
+||❔|MoreCombatInfo|
+||❔|MoreProjects|
+||❔|NerfFloorScanner|
+||❔|NoFriendlyFire|
+||❔|PauseOnProduction|
+||❔|PityUnlock|
+||❔|ProduceAsReady|
+||❔|RaidShowAlly|
+||❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
+||❔|ShowHunger|
+||❔|ShowTechLevel|
+||❔|ShowUpgradeResources|
+||❔|SilentFood|
+||❔|SimpleDataLoader|
+||❔|SkipDaysCommand|
+||❔|SortExcess|
+||❔|TabHotkeys|
+||❔|UnityExplorer|
+||❔|UpdateWorkshopByName|
 
 # Red's Optional Tweaks sub items.
 
