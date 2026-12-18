@@ -20,12 +20,16 @@ The name of the mods in the list below may be different than the name of the mod
 
 # Mods
 
+Temp Disabled Note:
+This mod has been temporarily disabled and no user intervention is required.  There is no need to unsubscribe.  Once the mod is compatible with 1.1, it will be automatically enabled.
+
+Thank you for the reports and your patience.
 |Status|Mod|
 |--|--|
-|❌|CommandAlly|
-|❌|ContextMenuHotkeys|
-|❌|StorageSort|
-|❌|LockItemTransfer|
+|❌|CommandAlly - temp disabled|
+|❌|ContextMenuHotkeys - temp disabled|
+|❌|StorageSort - temp disabled|
+|❌|LockItemTransfer - temp disabled|
 |❔|AutoLoadGame|
 |❔|CameraToExits|
 |❔|CompareDelta|
