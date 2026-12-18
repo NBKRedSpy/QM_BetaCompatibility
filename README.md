@@ -27,57 +27,57 @@ Thank you for the reports and your patience.
 
 **Needs tag update Column**: Not important to the user.  Means the informational Steam version tag needs to be updated.
 
-|Needs tag update|Status|Mod|
+|Status|Needs tag update|Mod|
 |--|--|--|
-|Y|✅|AutoLoadGame|
-|Y|✅|CompareDelta|
-|Y|✅|ExitWithoutSaveCommand|
-|Y|✅|ExtraDeployChecks|
-|Y|✅|GraphicsResolutionToTop|
-|Y|✅|HighlightDamagingEffects|
-|Y|✅|HoldToSkipTurn|
-|Y|✅|ImplantIndicator|
-|Y|✅|SpawnMonsterCommand|
-|Y|✅|SpawnMultipleCommand|
-|Y|✅|SpeedToggle|
-|Y|✅|StopOnDetected|
-||❌|CommandAlly - temp disabled|
-||❌|ContextMenuHotkeys - temp disabled|
-||❌|LockItemTransfer - temp disabled|
-||❌|RecycleHotKey - temp disabled|
-||❌|StorageSort - temp disabled|
-||❔|CameraToExits|
-||❔|DecreaseWeaponsDegradation|
-||❔|DontShootBoxes|
-||❔|EnemyCountIndicator_Continued|
-||❔|ExternalLog|
-||❔|FilterLog|
-||❔|ImprovedSort|
-||❔|InstantResearch|
-||❔|ItalianTranslation - new entries that are not translated|
-||❔|MapMarkers|
-||❔|MapMoveSpeed|
-||❔|MiniMapMoveCamera|
-||❔|MissionExpirationHighlight|
-||❔|MoreCombatInfo|
-||❔|MoreProjects|
-||❔|NerfFloorScanner|
-||❔|NoFriendlyFire|
-||❔|PauseOnProduction|
-||❔|PityUnlock|
-||❔|ProduceAsReady|
-||❔|RaidShowAlly|
-||❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-||❔|ShowHunger|
-||❔|ShowTechLevel|
-||❔|ShowUpgradeResources|
-||❔|SilentFood|
-||❔|SimpleDataLoader|
-||❔|SkipDaysCommand|
-||❔|SortExcess|
-||❔|TabHotkeys|
-||❔|UnityExplorer|
-||❔|UpdateWorkshopByName|
+|✅|Y|AutoLoadGame|
+|✅|Y|CompareDelta|
+|✅|Y|ExitWithoutSaveCommand|
+|✅|Y|ExternalLog|
+|✅|Y|ExtraDeployChecks|
+|✅|Y|GraphicsResolutionToTop|
+|✅|Y|HighlightDamagingEffects|
+|✅|Y|HoldToSkipTurn|
+|✅|Y|ImplantIndicator|
+|✅|Y|SpawnMonsterCommand|
+|✅|Y|SpawnMultipleCommand|
+|✅|Y|SpeedToggle|
+|✅|Y|StopOnDetected|
+|✅|Y|UpdateWorkshopByName|
+|❌||CommandAlly - temp disabled|
+|❌||ContextMenuHotkeys - temp disabled|
+|❌||LockItemTransfer - temp disabled|
+|❌||RecycleHotKey - temp disabled|
+|❌||StorageSort - temp disabled|
+|❔||CameraToExits|
+|❔||DecreaseWeaponsDegradation|
+|❔||DontShootBoxes|
+|❔||EnemyCountIndicator_Continued|
+|❔||FilterLog|
+|❔||ImprovedSort|
+|❔||InstantResearch|
+|❔||ItalianTranslation - new entries that are not translated|
+|❔||MapMarkers|
+|❔||MapMoveSpeed|
+|❔||MiniMapMoveCamera|
+|❔||MissionExpirationHighlight|
+|❔||MoreCombatInfo|
+|❔||MoreProjects|
+|❔||NerfFloorScanner|
+|❔||NoFriendlyFire|
+|❔||PauseOnProduction|
+|❔||PityUnlock|
+|❔||ProduceAsReady|
+|❔||RaidShowAlly|
+|❔||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
+|❔||ShowHunger|
+|❔||ShowTechLevel|
+|❔||ShowUpgradeResources|
+|❔||SilentFood|
+|❔||SimpleDataLoader|
+|❔||SkipDaysCommand|
+|❔||SortExcess|
+|❔||TabHotkeys|
+|❔||UnityExplorer|
 
 # Red's Optional Tweaks sub items.
 
