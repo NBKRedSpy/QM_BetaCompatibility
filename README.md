@@ -30,6 +30,7 @@ Thank you for the reports and your patience.
 |❌|ContextMenuHotkeys - temp disabled|
 |❌|StorageSort - temp disabled|
 |❌|LockItemTransfer - temp disabled|
+|❌|RecycleHotKey - temp disabled|
 |❔|AutoLoadGame|
 |❔|CameraToExits|
 |❔|CompareDelta|
@@ -59,7 +60,6 @@ Thank you for the reports and your patience.
 |❔|PityUnlock|
 |❔|ProduceAsReady|
 |❔|RaidShowAlly|
-|❔|RecycleHotKey|
 |❔|RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
 |❔|ShowHunger|
 |❔|ShowTechLevel|
