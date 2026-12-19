@@ -29,6 +29,7 @@ Thank you for the reports and your patience.
 
 |Status|Needs tag update|Mod|
 |--|--|--|
+|✅|N|NoFriendlyFire|
 |✅|Y|AutoLoadGame|
 |✅|Y|CompareDelta|
 |✅|Y|DecreaseWeaponsDegradation|
@@ -67,6 +68,7 @@ Thank you for the reports and your patience.
 |❌||CameraToExits - temp disabled|
 |❌||CommandAlly - temp disabled|
 |❌||ContextMenuHotkeys - temp disabled|
+|❌||ItalianTranslation - temp disabled - new entries that are not translated|
 |❌||LockItemTransfer - temp disabled|
 |❌||MapMarkers - temp disabled|
 |❌||PauseOnProduction - temp disabled|
@@ -76,9 +78,6 @@ Thank you for the reports and your patience.
 |❌||TabHotkeys - temp disabled|
 |❌||UnityExplorer - doesn't require disable, but not working|
 |❔||DontShootBoxes|
-|❌||ItalianTranslation - temp disabled - new entries that are not translated|
-|❔||NoFriendlyFire|
-
 
 # Red's Optional Tweaks sub items.
 
