@@ -51,6 +51,7 @@ Thank you for the reports and your patience.
 |❌||LockItemTransfer - temp disabled|
 |❌||MapMarkers - temp disabled|
 |❌||PauseOnProduction - temp disabled|
+|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
 |❌||RecycleHotKey - temp disabled|
 |❌||StorageSort - temp disabled|
 |❔||CameraToExits|
@@ -69,7 +70,6 @@ Thank you for the reports and your patience.
 |❔||PityUnlock|
 |❔||ProduceAsReady|
 |❔||RaidShowAlly|
-|❔||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
 |❔||ShowTechLevel|
 |❔||ShowUpgradeResources|
 |❔||SilentFood|
