@@ -73,7 +73,7 @@ Thank you for the reports and your patience.
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
 |❌||StorageSort - temp disabled|
 |❌||TabHotkeys - temp disabled|
-|❌||UnityExplorer|
+|❌||UnityExplorer - doesn't require disable, but not working|
 |❔||DontShootBoxes|
 |❔||ItalianTranslation - new entries that are not translated|
 |❔||NerfFloorScanner|
