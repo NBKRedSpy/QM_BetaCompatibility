@@ -31,6 +31,7 @@ Thank you for the reports and your patience.
 |--|--|--|
 |✅|Y|AutoLoadGame|
 |✅|Y|CompareDelta|
+|✅|Y|EnemyCountIndicator_Continued|
 |✅|Y|ExitWithoutSaveCommand|
 |✅|Y|ExternalLog|
 |✅|Y|ExtraDeployChecks|
@@ -38,6 +39,8 @@ Thank you for the reports and your patience.
 |✅|Y|HighlightDamagingEffects|
 |✅|Y|HoldToSkipTurn|
 |✅|Y|ImplantIndicator|
+|✅|Y|MapMoveSpeed|
+|✅|Y|ShowHunger|
 |✅|Y|SpawnMonsterCommand|
 |✅|Y|SpawnMultipleCommand|
 |✅|Y|SpeedToggle|
@@ -47,18 +50,16 @@ Thank you for the reports and your patience.
 |❌||ContextMenuHotkeys - temp disabled|
 |❌||LockItemTransfer - temp disabled|
 |❌||MapMarkers - temp disabled|
-|❌||PauseOnProduction|
+|❌||PauseOnProduction - temp disabled|
 |❌||RecycleHotKey - temp disabled|
 |❌||StorageSort - temp disabled|
 |❔||CameraToExits|
 |❔||DecreaseWeaponsDegradation|
 |❔||DontShootBoxes|
-|❔||EnemyCountIndicator_Continued|
 |❔||FilterLog|
 |❔||ImprovedSort|
 |❔||InstantResearch|
 |❔||ItalianTranslation - new entries that are not translated|
-|❔||MapMoveSpeed|
 |❔||MiniMapMoveCamera|
 |❔||MissionExpirationHighlight|
 |❔||MoreCombatInfo|
@@ -69,7 +70,6 @@ Thank you for the reports and your patience.
 |❔||ProduceAsReady|
 |❔||RaidShowAlly|
 |❔||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below|
-|❔||ShowHunger|
 |❔||ShowTechLevel|
 |❔||ShowUpgradeResources|
 |❔||SilentFood|
