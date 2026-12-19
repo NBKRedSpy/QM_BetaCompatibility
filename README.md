@@ -46,6 +46,7 @@ Thank you for the reports and your patience.
 |❌||CommandAlly - temp disabled|
 |❌||ContextMenuHotkeys - temp disabled|
 |❌||LockItemTransfer - temp disabled|
+|❌||PauseOnProduction|
 |❌||RecycleHotKey - temp disabled|
 |❌||StorageSort - temp disabled|
 |❔||CameraToExits|
@@ -64,7 +65,6 @@ Thank you for the reports and your patience.
 |❔||MoreProjects|
 |❔||NerfFloorScanner|
 |❔||NoFriendlyFire|
-|❔||PauseOnProduction|
 |❔||PityUnlock|
 |❔||ProduceAsReady|
 |❔||RaidShowAlly|
