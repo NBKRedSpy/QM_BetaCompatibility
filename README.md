@@ -46,6 +46,7 @@ Thank you for the reports and your patience.
 |❌||CommandAlly - temp disabled|
 |❌||ContextMenuHotkeys - temp disabled|
 |❌||LockItemTransfer - temp disabled|
+|❌||MapMarkers - temp disabled|
 |❌||PauseOnProduction|
 |❌||RecycleHotKey - temp disabled|
 |❌||StorageSort - temp disabled|
@@ -57,7 +58,6 @@ Thank you for the reports and your patience.
 |❔||ImprovedSort|
 |❔||InstantResearch|
 |❔||ItalianTranslation - new entries that are not translated|
-|❔||MapMarkers|
 |❔||MapMoveSpeed|
 |❔||MiniMapMoveCamera|
 |❔||MissionExpirationHighlight|
