@@ -48,6 +48,7 @@ Thank you for the reports and your patience.
 |✅|Y|MissionExpirationHighlight|
 |✅|Y|MoreCombatInfo|
 |✅|Y|MoreProjects|
+|✅|Y|NerfFloorScanner|
 |✅|Y|PityUnlock|
 |✅|Y|ProduceAsReady|
 |✅|Y|RaidShowAlly|
@@ -75,8 +76,7 @@ Thank you for the reports and your patience.
 |❌||TabHotkeys - temp disabled|
 |❌||UnityExplorer - doesn't require disable, but not working|
 |❔||DontShootBoxes|
-|❔||ItalianTranslation - new entries that are not translated|
-|❔||NerfFloorScanner|
+|❌||ItalianTranslation - temp disabled - new entries that are not translated|
 |❔||NoFriendlyFire|
 
 
