@@ -46,6 +46,12 @@ Thank you for the reports and your patience.
 |✅|Y|SpeedToggle|
 |✅|Y|StopOnDetected|
 |✅|Y|UpdateWorkshopByName|
+|✅|Y|MissionExpirationHighlight|
+|✅|Y|PityUnlock|
+|✅|Y|RaidShowAlly|
+|✅|Y|ImprovedSort|
+|✅|Y|ShowTechLevel|
+|✅|Y|ShowUpgradeResources|
 |❌||CommandAlly - temp disabled|
 |❌||ContextMenuHotkeys - temp disabled|
 |❌||LockItemTransfer - temp disabled|
@@ -54,29 +60,23 @@ Thank you for the reports and your patience.
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
 |❌||RecycleHotKey - temp disabled|
 |❌||StorageSort - temp disabled|
+|❌||TabHotkeys|
 |❔||CameraToExits|
 |❔||DecreaseWeaponsDegradation|
 |❔||DontShootBoxes|
 |❔||FilterLog|
-|❔||ImprovedSort|
 |❔||InstantResearch|
 |❔||ItalianTranslation - new entries that are not translated|
 |❔||MiniMapMoveCamera|
-|❔||MissionExpirationHighlight|
 |❔||MoreCombatInfo|
 |❔||MoreProjects|
 |❔||NerfFloorScanner|
 |❔||NoFriendlyFire|
-|❔||PityUnlock|
 |❔||ProduceAsReady|
-|❔||RaidShowAlly|
-|❔||ShowTechLevel|
-|❔||ShowUpgradeResources|
 |❔||SilentFood|
 |❔||SimpleDataLoader|
 |❔||SkipDaysCommand|
 |❔||SortExcess|
-|❔||TabHotkeys|
 |❔||UnityExplorer|
 
 # Red's Optional Tweaks sub items.
