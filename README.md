@@ -31,53 +31,54 @@ Thank you for the reports and your patience.
 |--|--|--|
 |✅|Y|AutoLoadGame|
 |✅|Y|CompareDelta|
+|✅|Y|DecreaseWeaponsDegradation|
 |✅|Y|EnemyCountIndicator_Continued|
 |✅|Y|ExitWithoutSaveCommand|
 |✅|Y|ExternalLog|
 |✅|Y|ExtraDeployChecks|
+|✅|Y|FilterLog|
 |✅|Y|GraphicsResolutionToTop|
 |✅|Y|HighlightDamagingEffects|
 |✅|Y|HoldToSkipTurn|
 |✅|Y|ImplantIndicator|
+|✅|Y|ImprovedSort|
+|✅|Y|InstantResearch|
 |✅|Y|MapMoveSpeed|
+|✅|Y|MiniMapMoveCamera|
+|✅|Y|MissionExpirationHighlight|
+|✅|Y|MoreCombatInfo|
+|✅|Y|MoreProjects|
+|✅|Y|PityUnlock|
+|✅|Y|ProduceAsReady|
+|✅|Y|RaidShowAlly|
 |✅|Y|ShowHunger|
+|✅|Y|ShowTechLevel|
+|✅|Y|ShowUpgradeResources|
+|✅|Y|SilentFood|
+|✅|Y|SimpleDataLoader|
+|✅|Y|SkipDaysCommand|
+|✅|Y|SortExcess|
 |✅|Y|SpawnMonsterCommand|
 |✅|Y|SpawnMultipleCommand|
 |✅|Y|SpeedToggle|
 |✅|Y|StopOnDetected|
 |✅|Y|UpdateWorkshopByName|
-|✅|Y|MissionExpirationHighlight|
-|✅|Y|PityUnlock|
-|✅|Y|RaidShowAlly|
-|✅|Y|ImprovedSort|
-|✅|Y|ShowTechLevel|
-|✅|Y|ShowUpgradeResources|
+|❌||CameraToExits - temp disabled|
 |❌||CommandAlly - temp disabled|
 |❌||ContextMenuHotkeys - temp disabled|
 |❌||LockItemTransfer - temp disabled|
 |❌||MapMarkers - temp disabled|
 |❌||PauseOnProduction - temp disabled|
-|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
 |❌||RecycleHotKey - temp disabled|
+|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
 |❌||StorageSort - temp disabled|
-|❌||TabHotkeys|
-|❔||CameraToExits|
-|❔||DecreaseWeaponsDegradation|
+|❌||TabHotkeys - temp disabled|
+|❌||UnityExplorer|
 |❔||DontShootBoxes|
-|❔||FilterLog|
-|❔||InstantResearch|
 |❔||ItalianTranslation - new entries that are not translated|
-|❔||MiniMapMoveCamera|
-|❔||MoreCombatInfo|
-|❔||MoreProjects|
 |❔||NerfFloorScanner|
 |❔||NoFriendlyFire|
-|❔||ProduceAsReady|
-|❔||SilentFood|
-|❔||SimpleDataLoader|
-|❔||SkipDaysCommand|
-|❔||SortExcess|
-|❔||UnityExplorer|
+
 
 # Red's Optional Tweaks sub items.
 
