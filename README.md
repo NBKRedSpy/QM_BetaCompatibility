@@ -29,6 +29,7 @@ Thank you for the reports and your patience.
 
 |Status|Needs tag update|Mod|
 |--|--|--|
+|☑️|N|ContextMenuHotkeys|
 |✅|N|NoFriendlyFire|
 |✅|Y|AutoLoadGame|
 |✅|Y|CompareDelta|
@@ -67,7 +68,6 @@ Thank you for the reports and your patience.
 |✅|Y|UpdateWorkshopByName|
 |❌||CameraToExits - temp disabled|
 |❌||CommandAlly - temp disabled|
-|❌||ContextMenuHotkeys - temp disabled|
 |❌||ItalianTranslation - temp disabled - new entries that are not translated|
 |❌||LockItemTransfer - temp disabled|
 |❌||MapMarkers - temp disabled|
