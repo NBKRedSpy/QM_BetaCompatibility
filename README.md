@@ -30,6 +30,7 @@ Thank you for the reports and your patience.
 |Status|Needs tag update|Internal Name|Workshop Name|
 |--|--|--|--|
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
+|☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |✅|N|NoFriendlyFire||
 |✅|Y|AutoLoadGame||
 |✅|Y|CompareDelta||
@@ -69,7 +70,6 @@ Thank you for the reports and your patience.
 |❌||CameraToExits - temp disabled||
 |❌||CommandAlly - temp disabled||
 |❌||ItalianTranslation - temp disabled - new entries that are not translated||
-|❌||LockItemTransfer - temp disabled|I Don't Want That! (Filter pickup items)|
 |❌||MapMarkers - temp disabled||
 |❌||PauseOnProduction - temp disabled||
 |❌||RecycleHotKey - temp disabled||
