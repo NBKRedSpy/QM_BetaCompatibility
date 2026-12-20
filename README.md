@@ -31,6 +31,7 @@ Thank you for the reports and your patience.
 |--|--|--|--|
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
+|☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
 |✅|N|NoFriendlyFire||
 |✅|Y|AutoLoadGame||
 |✅|Y|CompareDelta||
@@ -71,7 +72,6 @@ Thank you for the reports and your patience.
 |❌||CommandAlly - temp disabled||
 |❌||ItalianTranslation - temp disabled - new entries that are not translated||
 |❌||MapMarkers - temp disabled||
-|❌||PauseOnProduction - temp disabled||
 |❌||RecycleHotKey - temp disabled||
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
 |❌||StorageSort - temp disabled||
