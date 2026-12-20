@@ -27,57 +27,57 @@ Thank you for the reports and your patience.
 
 **Needs tag update Column**: Not important to the user.  Means the informational Steam version tag needs to be updated.
 
-|Status|Needs tag update|Mod|
-|--|--|--|
-|☑️|N|ContextMenuHotkeys|
-|✅|N|NoFriendlyFire|
-|✅|Y|AutoLoadGame|
-|✅|Y|CompareDelta|
-|✅|Y|DecreaseWeaponsDegradation|
-|✅|Y|EnemyCountIndicator_Continued|
-|✅|Y|ExitWithoutSaveCommand|
-|✅|Y|ExternalLog|
-|✅|Y|ExtraDeployChecks|
-|✅|Y|FilterLog|
-|✅|Y|GraphicsResolutionToTop|
-|✅|Y|HighlightDamagingEffects|
-|✅|Y|HoldToSkipTurn|
-|✅|Y|ImplantIndicator|
-|✅|Y|ImprovedSort|
-|✅|Y|InstantResearch|
-|✅|Y|MapMoveSpeed|
-|✅|Y|MiniMapMoveCamera|
-|✅|Y|MissionExpirationHighlight|
-|✅|Y|MoreCombatInfo|
-|✅|Y|MoreProjects|
-|✅|Y|NerfFloorScanner|
-|✅|Y|PityUnlock|
-|✅|Y|ProduceAsReady|
-|✅|Y|RaidShowAlly|
-|✅|Y|ShowHunger|
-|✅|Y|ShowTechLevel|
-|✅|Y|ShowUpgradeResources|
-|✅|Y|SilentFood|
-|✅|Y|SimpleDataLoader|
-|✅|Y|SkipDaysCommand|
-|✅|Y|SortExcess|
-|✅|Y|SpawnMonsterCommand|
-|✅|Y|SpawnMultipleCommand|
-|✅|Y|SpeedToggle|
-|✅|Y|StopOnDetected|
-|✅|Y|UpdateWorkshopByName|
-|❌||CameraToExits - temp disabled|
-|❌||CommandAlly - temp disabled|
-|❌||ItalianTranslation - temp disabled - new entries that are not translated|
-|❌||LockItemTransfer - temp disabled|
-|❌||MapMarkers - temp disabled|
-|❌||PauseOnProduction - temp disabled|
-|❌||RecycleHotKey - temp disabled|
-|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled|
-|❌||StorageSort - temp disabled|
-|❌||TabHotkeys - temp disabled|
-|❌||UnityExplorer - doesn't require disable, but not working|
-|❔||DontShootBoxes|
+|Status|Needs tag update|Internal Name|Workshop Name|
+|--|--|--|--|
+|☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
+|✅|N|NoFriendlyFire||
+|✅|Y|AutoLoadGame||
+|✅|Y|CompareDelta||
+|✅|Y|DecreaseWeaponsDegradation||
+|✅|Y|EnemyCountIndicator_Continued||
+|✅|Y|ExitWithoutSaveCommand||
+|✅|Y|ExternalLog||
+|✅|Y|ExtraDeployChecks||
+|✅|Y|FilterLog||
+|✅|Y|GraphicsResolutionToTop||
+|✅|Y|HighlightDamagingEffects||
+|✅|Y|HoldToSkipTurn||
+|✅|Y|ImplantIndicator||
+|✅|Y|ImprovedSort||
+|✅|Y|InstantResearch||
+|✅|Y|MapMoveSpeed||
+|✅|Y|MiniMapMoveCamera||
+|✅|Y|MissionExpirationHighlight||
+|✅|Y|MoreCombatInfo||
+|✅|Y|MoreProjects||
+|✅|Y|NerfFloorScanner||
+|✅|Y|PityUnlock||
+|✅|Y|ProduceAsReady||
+|✅|Y|RaidShowAlly||
+|✅|Y|ShowHunger||
+|✅|Y|ShowTechLevel||
+|✅|Y|ShowUpgradeResources||
+|✅|Y|SilentFood||
+|✅|Y|SimpleDataLoader||
+|✅|Y|SkipDaysCommand||
+|✅|Y|SortExcess||
+|✅|Y|SpawnMonsterCommand||
+|✅|Y|SpawnMultipleCommand||
+|✅|Y|SpeedToggle||
+|✅|Y|StopOnDetected||
+|✅|Y|UpdateWorkshopByName||
+|❌||CameraToExits - temp disabled||
+|❌||CommandAlly - temp disabled||
+|❌||ItalianTranslation - temp disabled - new entries that are not translated||
+|❌||LockItemTransfer - temp disabled|I Don't Want That! (Filter pickup items)|
+|❌||MapMarkers - temp disabled||
+|❌||PauseOnProduction - temp disabled||
+|❌||RecycleHotKey - temp disabled||
+|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
+|❌||StorageSort - temp disabled||
+|❌||TabHotkeys - temp disabled||
+|❌||UnityExplorer - doesn't require disable, but not working||
+|❔||DontShootBoxes||
 
 # Red's Optional Tweaks sub items.
 
