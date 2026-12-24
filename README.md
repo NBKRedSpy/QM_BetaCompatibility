@@ -1,4 +1,4 @@
-The compatibility of my mods with the specifed version
+The compatibility of my mods with the specified version
 
 |||
 |--|--|
@@ -29,6 +29,7 @@ Thank you for the reports and your patience.
 
 |Status|Needs tag update|Internal Name|Workshop Name|
 |--|--|--|--|
+|☑️||CameraToExits||
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
@@ -68,7 +69,6 @@ Thank you for the reports and your patience.
 |✅|Y|SpeedToggle||
 |✅|Y|StopOnDetected||
 |✅|Y|UpdateWorkshopByName||
-|❌||CameraToExits - temp disabled||
 |❌||CommandAlly - temp disabled||
 |❌||ItalianTranslation - temp disabled - new entries that are not translated||
 |❌||MapMarkers - temp disabled||
