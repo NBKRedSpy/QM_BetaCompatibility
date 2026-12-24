@@ -29,7 +29,7 @@ Thank you for the reports and your patience.
 
 |Status|Needs tag update|Internal Name|Workshop Name|
 |--|--|--|--|
-|☑️||CameraToExits||
+|☑️||CameraToExits|Camera To Exits|
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
