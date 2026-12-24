@@ -33,6 +33,7 @@ Thank you for the reports and your patience.
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
+|☑️|N|StorageSort|Storage and Backpack Sort, Drop, and Drop One|
 |☑️|N|TabHotkeys|Tab Hotkeys|
 |✅|N|NoFriendlyFire||
 |✅|Y|AutoLoadGame||
@@ -70,12 +71,11 @@ Thank you for the reports and your patience.
 |✅|Y|SpeedToggle||
 |✅|Y|StopOnDetected||
 |✅|Y|UpdateWorkshopByName||
-|❌||CommandAlly - temp disabled||
-|❌||ItalianTranslation - temp disabled||
 |❌||MapMarkers - temp disabled - Requires more work||
 |❌||RecycleHotKey - temp disabled - has binding and corpse screen changes required.||
+|❌||CommandAlly - temp disabled||
+|❌||ItalianTranslation - temp disabled||
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
-|❌||StorageSort - temp disabled||
 |❌||UnityExplorer - doesn't require disable, but not working||
 |❔||DontShootBoxes||
 
