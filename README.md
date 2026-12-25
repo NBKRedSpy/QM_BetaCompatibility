@@ -29,16 +29,19 @@ Thank you for the reports and your patience.
 
 |Status|Needs tag update|Internal Name|Workshop Name|
 |--|--|--|--|
-|☑️||CameraToExits|Camera To Exits|
+|☑️|N|CameraToExits|Camera To Exits|
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
 |☑️|N|StorageSort|Storage and Backpack Sort, Drop, and Drop One|
 |☑️|N|TabHotkeys|Tab Hotkeys|
+|☑️|N|UnityExplorer|Quasimorph Unity Explorer|
+|✅|N|CommandAlly - temp disabled - game has made improvements, so may need to change the mod's purpose||
 |✅|N|NoFriendlyFire||
 |✅|Y|AutoLoadGame||
 |✅|Y|CompareDelta||
 |✅|Y|DecreaseWeaponsDegradation||
+|✅|Y|DontShootBoxes|Don't Shoot Boxes!|
 |✅|Y|EnemyCountIndicator_Continued||
 |✅|Y|ExitWithoutSaveCommand||
 |✅|Y|ExternalLog||
@@ -73,11 +76,8 @@ Thank you for the reports and your patience.
 |✅|Y|UpdateWorkshopByName||
 |❌||MapMarkers - temp disabled - Requires more work||
 |❌||RecycleHotKey - temp disabled - has binding and corpse screen changes required.||
-|❌||CommandAlly - temp disabled||
 |❌||ItalianTranslation - temp disabled||
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
-|❌||UnityExplorer - doesn't require disable, but not working||
-|❔||DontShootBoxes||
 
 # Red's Optional Tweaks sub items.
 
