@@ -83,17 +83,17 @@ Thank you for the reports and your patience.
 
 |Status|Mod|
 |--|--|
-|❔|AlwaysHighlight|
-|❔|DurabilityDelta|
-|❔|FasterElevator|
-|❔|HoldToReload|
-|❔|MercenaryClassOutOfDate|
-|❔|Mouse Quick Toss Rebind|
-|❔|QMeterVisual|
-|❔|RecycleAndFridgeHotkey|
-|❔|RepeatProductionOrder|
-|❔|ShipSpeedBoost|
-|❔|ShowCapsuleAmount|
-|❔|ShowExpMaxed|
-|❔|SplitStackHotkeys|
-|❔|StackTotalInventoryCount|
+|✅|MercenaryClassOutOfDate|
+|✅|RecycleAndFridgeHotkey|
+|✅|RepeatProductionOrder|
+|✅|ShipSpeedBoost|
+|✅|QMeterVisual - need quasi planet now to test.|
+|Remove - ❔|AlwaysHighlight - remove this|
+|❌|ShowCapsuleAmount -magnum upgrade|
+|✅|ShowExpMaxed|
+|✅|DurabilityDelta|
+|✅|FasterElevator|
+|✅|HoldToReload|
+|✅|Mouse Quick Toss Rebind|
+|✅|SplitStackHotkeys|
+|✅|StackTotalInventoryCount|
