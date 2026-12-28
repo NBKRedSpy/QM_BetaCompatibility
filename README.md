@@ -31,8 +31,10 @@ Thank you for the reports and your patience.
 |--|--|--|--|
 |☑️|N|CameraToExits|Camera To Exits|
 |☑️|N|ContextMenuHotkeys|Hotkeys for Context Menus|
+|☑️|N|ItalianTranslation|Italiano (Italian Translation)|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
+|☑️ - Works||RecycleHotKey - Has X key conflict.  Need a way to prevent the game from trying to use other keys on the inspect page. |Recycle and Amputate QoL|
 |☑️|N|StorageSort|Storage and Backpack Sort, Drop, and Drop One|
 |☑️|N|TabHotkeys|Tab Hotkeys|
 |☑️|N|UnityExplorer|Quasimorph Unity Explorer|
@@ -75,8 +77,6 @@ Thank you for the reports and your patience.
 |✅|Y|StopOnDetected||
 |✅|Y|UpdateWorkshopByName||
 |❌||MapMarkers - temp disabled - Requires more work||
-|❌||RecycleHotKey - temp disabled - has binding and corpse screen changes required.||
-|❌||ItalianTranslation - temp disabled||
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
 
 # Red's Optional Tweaks sub items.
