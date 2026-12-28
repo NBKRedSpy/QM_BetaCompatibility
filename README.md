@@ -77,7 +77,7 @@ Thank you for the reports and your patience.
 |✅|Y|SpeedToggle||
 |✅|Y|StopOnDetected||
 |✅|Y|UpdateWorkshopByName||
-|❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
+|✅||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
 
 # Red's Optional Tweaks sub items.
 
@@ -88,8 +88,7 @@ Thank you for the reports and your patience.
 |✅|RepeatProductionOrder|
 |✅|ShipSpeedBoost|
 |✅|QMeterVisual - need quasi planet now to test.|
-|Remove - ❔|AlwaysHighlight - remove this|
-|❌|ShowCapsuleAmount -magnum upgrade|
+|✅|ShowCapsuleAmount -magnum upgrade|
 |✅|ShowExpMaxed|
 |✅|DurabilityDelta|
 |✅|FasterElevator|
