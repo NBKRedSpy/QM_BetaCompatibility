@@ -38,6 +38,7 @@ Thank you for the reports and your patience.
 |☑️|N|StorageSort|Storage and Backpack Sort, Drop, and Drop One|
 |☑️|N|TabHotkeys|Tab Hotkeys|
 |☑️|N|UnityExplorer|Quasimorph Unity Explorer|
+|☑️|N|MapMarkers|Map Markers|
 |✅|N|CommandAlly - temp disabled - game has made improvements, so may need to change the mod's purpose||
 |✅|N|NoFriendlyFire||
 |✅|Y|AutoLoadGame||
@@ -76,7 +77,6 @@ Thank you for the reports and your patience.
 |✅|Y|SpeedToggle||
 |✅|Y|StopOnDetected||
 |✅|Y|UpdateWorkshopByName||
-|❌||MapMarkers - temp disabled - Requires more work||
 |❌||RedsOptionalTweaks see [subsection](#reds-optional-tweaks-sub-items) below - temp disabled||
 
 # Red's Optional Tweaks sub items.
