@@ -34,7 +34,7 @@ Thank you for the reports and your patience.
 |☑️|N|ItalianTranslation|Italiano (Italian Translation)|
 |☑️|N|LockItemTransfer|I Don't Want That! (Filter pickup items)|
 |☑️|N|PauseOnProduction|Pause On Production, Recycle, Training|
-|☑️ N Works||RecycleHotKey - Has X key conflict.  Need a way to prevent the game from trying to use other keys on the inspect page. |Recycle and Amputate QoL|
+|☑️ Works|N|RecycleHotKey - Has X key conflict.  Need a way to prevent the game from trying to use other keys on the inspect page. |Recycle and Amputate QoL|
 |☑️|N|StorageSort|Storage and Backpack Sort, Drop, and Drop One|
 |☑️|N|TabHotkeys|Tab Hotkeys|
 |☑️|N|UnityExplorer|Quasimorph Unity Explorer|
